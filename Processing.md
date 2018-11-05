@@ -1,4 +1,4 @@
 # Aquí se almacena todos los textos relacionados con Processing
 ## [Funciones](https://github.com/LCCMX/Graficos/wiki/Funciones)
-## Clases
+## [Clases](https://github.com/LCCMX/Graficos/wiki/Clases)
 ## Arreglos
