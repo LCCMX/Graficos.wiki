@@ -24,4 +24,35 @@ Creamos el arreglo en el momento que definimos el tamaño:
 
 `int [] arrayOfInts = new int [42];`
 
+## Inicializando un arreglo
+Nos referimos a cada elemento en el arreglo individualmente especificando su índice, empezando con el cero para la primer posición en la lista
+
+`nombreArreglo[índice]`
+
+`cosa[0] = 8;`
+
+`cosa [1] = 3;`
+
+otra manera es escribir la lista de valores dentro de llaves separados por comas:
+
+`int[] arreglo = {1,5,8,40};`
+
+Por lo regular es difícil encontrar este tipo de inicialización en los programas ya que usamos los arreglos para solucionar por medio de las listas grandes lineas de código, accesando a mas de 100 elementos por ejemplo.
+
+La solución es iterar por los elementos del arreglo por medio de los loops.
+
+`for (int n = 0; n < 100o; n++){
+valores[n]= random(0,10);
+}`
+
+Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo queda un problema referente a casos de programación real y es el hecho de que el numero 1000 es un numero puesto por nosotros;
+ para esto podemos accesar al tamaño del arreglo de manera dinámica por medio de la propiedad _length_ la cual posee cada arreglo:
+
+`nombreDelArreglo.length`
+
+quedando así:
+
+`for (int n = 0; n < values.length; n++){
+valores[n]= random(0,10);
+}`
 
