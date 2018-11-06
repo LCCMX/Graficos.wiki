@@ -1,0 +1,27 @@
+# Arreglos
+## ¿Qué es un arreglo?
+Nos permite contener en un sólo elemento una _lista_ de variables.
+Un programa requiere múltiples instancias de datos similares, en esos casos los arreglos nos vienen como anillo al dedo.
+El tener una lista de variables nos es útil de dos principales maneras:
+1. la lista guarda los elementos y permite localizarlos
+2. la lista guarda el orden de los mismos
+
+**El orden de la información es tan importante como la información misma**
+
+Cada elemento de la lista posee un _índice_ único, un valor de tipo entero que designa la posición en la lista.
+En todos los casos el nombre del arreglo refiere a la lista como un todo, mientras que cada elemento puede ser accesado por medio de su posición.
+
+## Declarar y crear un arreglo
+Los arreglos se declaran de la misma manera que las variables, sólo que se ven un tanto distintos por el uso de brackets vacíos:
+
+`int [] arrayOfInts;`
+
+Esto indica que "arrayOfInts" almacenara una lista de enteros.
+
+Una propiedad fundamental de los arreglos es que son de un tamaño específico, **y una vez que definimos el tamaño no puede ser modificado**
+
+Creamos el arreglo en el momento que definimos el tamaño:
+
+`int [] arrayOfInts = new int [42];`
+
+
