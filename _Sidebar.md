@@ -4,4 +4,5 @@
 ### [Clases](https://github.com/LCCMX/Graficos/wiki/Clases)
 ### [Arreglos](https://github.com/LCCMX/Graficos/wiki/Arreglos)
 ## Operaciones Matemáticas Útiles
+####[Módulo](https://github.com/LCCMX/Graficos/wiki/m%C3%B3dulo)
 
