@@ -1,6 +1,6 @@
 # Random
 
-Es un generador de números aleatorios con una distribución uniforme, esto es si le pedimos que genere números entre 0 y 9, o saldrá 10% del tiempo, 1 10%, etc. (ver random00 para comprobar este hecho).
+Es un generador de números aleatorios con una distribución uniforme, esto es si le pedimos que genere números entre 0 y 9, o saldrá 10% del tiempo, 1 10%, etc. (ver [random00](https://github.com/LCCMX/Graficos/blob/master/Processing/operacionesMatematicasUtiles/Aleatoriedad_y_probabilidad/random00/random00.pde) para comprobar este hecho).
 
 Este tipo de funciones de aleatoriedad las llamamos pseudo-random, es una función matemática que simula lo aleatorio.
 
@@ -28,4 +28,4 @@ Una estrategia par aplicar probabilidad mediante el uso de la función random es
 
 La misma técnica aplica a múltiples salidas:
 
-**Salida A = 60%, Salida B = 10, Salida C = 30%** (ver probabilidad00)
+**Salida A = 60%, Salida B = 10, Salida C = 30%** (ver [probabilidad00](https://github.com/LCCMX/Graficos/blob/master/Processing/operacionesMatematicasUtiles/Aleatoriedad_y_probabilidad/probabilidad00/probabilidad00.pde))
