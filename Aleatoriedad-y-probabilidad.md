@@ -14,7 +14,7 @@ Pensemos en una moneda que se tira al aire, solo tiene dos posibles salidas: ág
 
 También podemos calcular la probabilidad de que eventos múltiples ocurran en una secuencia. Por ejemplo la probabilidad de que sea sol al tirar al aire la moneda tres veces seguidas es:
 
-          **(1/2)*(1/2)*(1/2)= 1/8 (0.125)**
+ **(1/2)*(1/2)*(1/2)= 1/8 (0.125)**
 
 En otras palabras la moneda tiene la posibilidad de ser sol es de  1 a 8 veces.
 
