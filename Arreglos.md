@@ -41,7 +41,7 @@ Por lo regular es difícil encontrar este tipo de inicialización en los program
 
 La solución es iterar por los elementos del arreglo por medio de los loops.
 
-`for (int n = 0; n < 100o; n++){
+`for (int n = 0; n < 1000; n++){
 valores[n]= random(0,10);
 }`
 
