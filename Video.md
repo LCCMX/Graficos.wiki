@@ -44,3 +44,11 @@ o:
 `void movieEvent(Movie movie){movie.read();}`
 
 y mostrar la imagen `image(movie,0,0)`
+
+# Software Mirrors
+
+Desarrollar software que manipule una imagen que este entrando en vivo por una cámara web es a lo que referimos como espejo, porque provee un reflejo digital del espectador. Processing es un ambiente excelente para hacer prototipos y experimentaciones con los software mirrors.
+
+Comencemos con un ejemplo que capture una imagen de video a 80x60 pixeles y reendere 640x480.(8x8)
+[video04]
+
