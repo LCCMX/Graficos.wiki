@@ -1,7 +1,7 @@
-# funciones
+# Funciones
 
 
-Las funciones son llamadas también “Procedimientos” o “métodos” o “subrutinas”. El término que usamos nosotros es el de funciones, sin embargo en otros lenguajes pueden referirse como procedimientos, en Java específicamente el término técnico correcto es “método”.
+Las funciones son llamadas también "procedimientos” o “métodos” o “subrutinas”. El término que usamos nosotros es el de funciones, sin embargo en otros lenguajes pueden referirse como procedimientos, en Java específicamente el término correcto es “método”.
 
 ## Modularidad
 
@@ -28,9 +28,9 @@ Dentro del sketch, en la parte de `draw()` es necesario llamar a la función par
 
 ` functionName();`
 
-[Ejemplo](https://www.openprocessing.org/sketch/654387)
+[Ejemplo 00](https://www.openprocessing.org/sketch/654387)
 
-## Argumentos (funciones 01,02,03,04,05,06)
+## Argumentos (funciones 01,02,03,04,05)
   
 Las funciones tienen más a cargo que sólo romper un programa en pedazos.
 
