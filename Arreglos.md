@@ -14,7 +14,7 @@ En todos los casos el nombre del arreglo refiere a la lista como un todo, mientr
 ## Declarar y crear un arreglo
 Los arreglos se declaran de la misma manera que las variables, sólo que se ven un tanto distintos por el uso de brackets vacíos:
 
-`int [] arrayOfInts;`
+    int [] arrayOfInts;
 
 Esto indica que "arrayOfInts" almacenara una lista de enteros.
 
@@ -22,37 +22,35 @@ Una propiedad fundamental de los arreglos es que son de un tamaño específico, 
 
 Creamos el arreglo en el momento que definimos el tamaño:
 
-`int [] arrayOfInts = new int [42];`
+    int[] arrayOfInts = new int [42];
 
 ## Inicializando un arreglo
+
 Nos referimos a cada elemento en el arreglo individualmente especificando su índice, empezando con el cero para la primer posición en la lista
 
-`nombreArreglo[índice]`
+    nombreArreglo[índice] = valor guardado;
+    nombreArreglo[0] = 8;
+    nombreArreglo[1] = 3;
 
-`cosa[0] = 8;`
+Otra manera es escribir la lista de valores dentro de llaves separados por comas:
 
-`cosa [1] = 3;`
+    int[] arreglo = {1,5,8,40};
 
-otra manera es escribir la lista de valores dentro de llaves separados por comas:
+Por lo regular es difícil encontrar este tipo de inicialización en los programas, ya que usamos los arreglos para ahorrarnos lineas de código, como el acceso a mas de 100 elementos. En vez de escribir `nombreDelArreglo[0] = valor`, la solución es iterar los elementos del arreglo por medio de un loop.
 
-`int[] arreglo = {1,5,8,40};`
+    for (int n = 0; n < 100; n++){
+        valores[n]= random(0,10);
+    }
 
-Por lo regular es difícil encontrar este tipo de inicialización en los programas ya que usamos los arreglos para solucionar por medio de las listas grandes lineas de código, accesando a mas de 100 elementos por ejemplo.
+[Ejemplo - Arreglos 00](https://www.openprocessing.org/sketch/655068)
 
-La solución es iterar por los elementos del arreglo por medio de los loops.
+Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo queda un problema referente a casos de programación real y es el hecho de que el numero 1000 es un numero puesto por nosotros; para esto podemos acceder al tamaño del arreglo de manera dinámica por medio de la propiedad _length_ la cual posee cada arreglo `nombreDelArreglo.length`, quedando así:
 
-`for (int n = 0; n < 1000; n++){
-valores[n]= random(0,10);
-}`
+    for (int n = 0; n < values.length; n++){
+        valores[n]= random(0,10);
+    }
 
-Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo queda un problema referente a casos de programación real y es el hecho de que el numero 1000 es un numero puesto por nosotros;
- para esto podemos accesar al tamaño del arreglo de manera dinámica por medio de la propiedad _length_ la cual posee cada arreglo:
-
-`nombreDelArreglo.length`
-
-quedando así:
-
-`for (int n = 0; n < values.length; n++){
-valores[n]= random(0,10);
-}`
-
+*[Ejemplo - Arreglos 01](https://www.openprocessing.org/sketch/655072)
+*[Ejemplo - Arreglos 02](https://www.openprocessing.org/sketch/655079)
+*[Extra - Ball Array](https://www.openprocessing.org/sketch/655089)
+*[Extra - Beaty Array](https://www.openprocessing.org/sketch/655093)
