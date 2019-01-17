@@ -1,6 +1,6 @@
-# clases
+# Clases
 
-Es importante comprender que no entramos en otra manera que altera los fundamentales de la programación, desde siempre hemos estado usando lo que hasta ahora vemos, lo nuevo es la manera de pensar y estructurar. una nueva manera de organizar lo aprendido.
+Es importante comprender los fundamentos de la programación, desde siempre hemos estado usando lo que hasta ahora vemos, lo nuevo es la manera de pensar y estructurar. Una nueva manera de organizar lo aprendido.
 
 ## Data y funcionalidad
 
@@ -8,77 +8,118 @@ Esto es lo que se conoce como OOP Programación orientada a objetos (Object Orie
 
 ### ¿Qué es un objeto?
 
-un objeto es una cosa que tiene propiedades y puede hacer cosas
-Las propiedades en los objetos son lo que conocemos como variables
-y las cosas que puede hacer son las funciones
+Un objeto es una cosa que tiene propiedades y puede hacer cosas. Las propiedades en los objetos son lo que conocemos como variables y las cosas que puede hacer son las funciones.
 
 ## ¿Qué es una clase?
 
-Una clase es un template del objeto
+Una clase es un template del objeto donde viene especificada información relacionada con ella y las instrucciones que se realizaran. 
 
-## Escribiendo clases (clases00)
+## Escribiendo clases (Clases 00)
 
 Incluye 4 elementos:
 
 ### Nombre
 
-es especificado por “class ComoQuierasQueSeLLame”, y luego brackets
-los nombres de las clases tradicionalmente comienzan en mayúscula.
+Es especificado por `class`, el nombre de la clase `ComoQuierasQueSeLlame` y luego brackets(los nombres de las clases tradicionalmente comienzan en mayúscula).
+
+    class ComoQuierasQueSeLlame {
+    //
+    //
+    }
 
 ### Data
 
-La data es una colección de variables
-normalmente las llamamos instancias
+La data es una colección de variables normalmente las llamamos instancias.
+
+    class ComoQuierasQueSeLlame {
+        int xPos, Ypos;
+    //
+    }
 
 ### Constructor
 
-es una función especial dentro de la clase que crea la instancia del objeto en sí
-Es donde damos las instrucciones de cómo setear el objeto
-Siempre tiene el mismo nombre de la clase y se invoca usando el operador new
+Es una función especial dentro de la clase que crea la instancia del objeto en sí. Es donde damos las instrucciones de cómo inicializar el objeto. 
+Siempre tiene el mismo nombre de la clase y va seguido de dos paracentesis.
+
+    class ComoQuierasQueSeLlame {
+        int xPos, Ypos;
+        ComoQuierasQueSeLlame(){
+            Xpos = valor(1,2.98,random(),'s',"palabra");
+            Ypos= valor(1,2.98,random(),'s',"palabra");
+        }
+    }
 
 ### Métodos
 
-estas son las funciones que vimos anteriormente
-La clase existe en su propio bloque de código y se puede poner en cualquier parte del programa
+Estas son las funciones que vimos anteriormente, es donde se ejecutan instrucciones especificas.
 
-## Creando objetos (clases01)
+    class ComoQuierasQueSeLlame {
+        int xPos, Ypos;
+        ComoQuierasQueSeLlame(){
+            Xpos = valor(1,2.98,random(),'s',"palabra");
+            Ypos= valor(1,2.98,random(),'s',"palabra");
+        }
+        NombreDeLaFuncion(){
+        }
+    }
 
-Declaramos el objeto pensando en cómo la hacemos con las variables
+### Nota
+La clase existe en su propio bloque de código y se puede poner en cualquier parte del programa. Las variables establecidas dentro de la clase, solo son utilizadas por ella misma. Es decir se comportan como variables locales de la clase.
 
-`Clase clase`
+[Ejemplo - Clases 00](https://github.com/LCCMX/Graficos/blob/master/Processing/B%C3%A1sicos/clases/clases00/clases00.pde)
 
-Solo que aquí el tipo dato es la clase, son catalogados como tipo dato complejo.
+## Creando objetos (Clases 01)
+
+En la primera linea de código o antes de `setup()` declaramos el objeto pensando en cómo lo hacemos con las variables. Solo que aquí el tipo dato es la clase, estos son catalogados como tipo dato complejo.
+
+    Clase clase
+    
+    void setup(){....
 
 ### Inicializar el objeto
 
-`clase = new Clase();`
+Dentro de `setup()` se inicializa el objeto. Nombre del objeto `clase`, seguido de un signo de `=` y por ultimo el nombre de la clase con paréntesis `Clase()`. 
 
-usamos el objeto de la siguiente manera:
+    void setup(){
+        size(600,600);
+        clase = new Clase();
+    }
 
-llamamos a las funciones:
+### Llamada de funciones con objetos
 
-        `variableName.objectMethod(MethodArguments);`
+Cuando el objeto va a ser llamado dentro de tu código para ejecutarse, es necesario utilizar el nombre del objeto `clase`, seguido de un `.`, la función o método que sera utilizado `método()`.
 
+    clase.metodo();
 
-        clase.dibuja()
+En caso de que tu función/método utilice argumentos, solo tienes que especificar los valores en la llamada. De la siguiente manera:
 
-     `  clase.avanza();`
+      clase.metodo(variables(int,float,string,char,boolean),variables(int,float,string,char,boolean));`
 
-## Processing tabs.
- 
-Todo esto se puede poner en un solo programa vía las tabs
+[Ejemplo - Clases 01](https://www.openprocessing.org/sketch/655036)
 
 ## Argumentos del constructor
 
-el constructor se puede condicionar para recibir argumentos que hacen de los objetos que se crean algo único.
+El constructor se puede condicionar para recibir argumentos que hacen de los objetos algo único.
 
-   ` Objeto(float x, float y){`
-    `pos = x;`
-    `altura = y;`
-    `}`
+    class Objeto{
+    float ancho, altura;
+    
+    Objeto(float x, float y){
+        ancho = x;
+        altura = y;
+        }
+    }
 
-Entonces cuando llamamos al objeto podemos:
+Entonces cuando declaramos al objeto al inicio de `setup()`:
 
-`    objeto(100,100);`
-    `objeto1(200,200);`
+    void setup(){
+        size(600,600);
+        objeto = new Objeto(100,100);
+        objeto1 = new Objeto(200,200);
+    }
 
+### Processing tabs.
+ 
+Processing te da la posibilidad de estructurar tu código de forma mas ordenada con las pestañas/tabs, ahí puedes especificar tu clase sin tener que dejarlo en la misma pestaña. Solo tienes que ir aun lado del nombre de tu archivo y dar click en el triangulo blanco. Te aparecerá una ventanilla donde puedes crear tu pestaña.
+
+[Ejemplo - Clases 02](https://www.openprocessing.org/sketch/655040)
