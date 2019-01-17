@@ -50,7 +50,7 @@ Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo
         valores[n]= random(0,10);
     }
 
-*[Ejemplo - Arreglos 01](https://www.openprocessing.org/sketch/655072)
-*[Ejemplo - Arreglos 02](https://www.openprocessing.org/sketch/655079)
-*[Extra - Ball Array](https://www.openprocessing.org/sketch/655089)
-*[Extra - Beaty Array](https://www.openprocessing.org/sketch/655093)
+* [Ejemplo - Arreglos 01](https://www.openprocessing.org/sketch/655072)
+* [Ejemplo - Arreglos 02](https://www.openprocessing.org/sketch/655079)
+* [Extra - Ball Array](https://www.openprocessing.org/sketch/655089)
+* [Extra - Beaty Array](https://www.openprocessing.org/sketch/655093)
