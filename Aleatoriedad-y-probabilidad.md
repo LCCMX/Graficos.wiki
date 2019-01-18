@@ -8,6 +8,8 @@ Es una funcion dentro de processing, se encarga de generar números aleatorios c
 
 Este tipo de funciones de aleatoriedad las llamamos _pseudo-random_, es una función matemática que simula lo aleatorio.
 
+### Ejemplo
+
 [Ejemplo - Random 00](https://www.openprocessing.org/sketch/655292)
 
 ## Probabilidad
@@ -39,5 +41,7 @@ La misma técnica aplica a múltiples salidas:
     Salida A = 60%
     Salida B = 10
     Salida C = 30% 
+
+### Ejemplo
 
 [Ejemplo - Probabilidad 00](https://www.openprocessing.org/sketch/655290)
