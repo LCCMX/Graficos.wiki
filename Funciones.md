@@ -14,21 +14,21 @@ Las funciones son el medio para tomar partes del programa y separarles en piezas
 ## Declarar, definir y llamar una función (función 00)
 
 ### Definir una función.
-Definir una función le podemos llamar también declaración, consta de tres partes:
-* tipo de retorno
-* nombre de la función
-* argumentos
 
-`   returnType  functionName (arguments)`
-`{`
-    `//código del cuerpo de la función`
-`}`
+Definir una función le podemos llamar también declaración, consta de tres partes: **tipo de retorno**, _nombre de la función_, **argumentos**.
+
+    returnType  functionName (arguments) {
+    //código del cuerpo de la función`
+    }
+
 ### Llamar una función.
 Dentro del sketch, en la parte de `draw()` es necesario llamar a la función para que se ejecute.
 
 ` functionName();`
 
-[Ejemplo 00](https://www.openprocessing.org/sketch/654387)
+### Ejemplo
+
+[Ejemplo - Función 00](https://www.openprocessing.org/sketch/654387)
 
 ## Argumentos (funciones 01,02,03,04,05)
   
@@ -50,11 +50,11 @@ Cosas Para Recordar:
 
 ### Ejemplos
 
-* [Ejemplo 01](https://www.openprocessing.org/sketch/654400)
-* [Ejemplo 02](https://www.openprocessing.org/sketch/654408)
-* [Ejemplo 03](https://www.openprocessing.org/sketch/654415)
-* [Ejemplo 04](https://www.openprocessing.org/sketch/654418)
-* [Ejemplo 05](https://www.openprocessing.org/sketch/654434)
+* [Ejemplo - Función 01](https://www.openprocessing.org/sketch/654400)
+* [Ejemplo - Función 02](https://www.openprocessing.org/sketch/654408)
+* [Ejemplo - Función 03](https://www.openprocessing.org/sketch/654415)
+* [Ejemplo - Función 04](https://www.openprocessing.org/sketch/654418)
+* [Ejemplo - Función 05](https://www.openprocessing.org/sketch/654434)
 
 ## Regresar un valor (función 06)
 
@@ -68,4 +68,6 @@ Por lo tanto si queremos escribir una función que nos de un valor de retorno en
 
 De no hacerlo obtendremos un error.
 
-* [Ejemplo 06](https://www.openprocessing.org/sketch/654445)
+### Ejemplo
+
+* [Ejemplo - Función 06](https://www.openprocessing.org/sketch/654445)
