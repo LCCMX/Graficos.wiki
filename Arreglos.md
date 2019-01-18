@@ -42,6 +42,8 @@ Por lo regular es difícil encontrar este tipo de inicialización en los program
         valores[n]= random(0,10);
     }
 
+### Ejemplo
+
 [Ejemplo - Arreglos 00](https://www.openprocessing.org/sketch/655068)
 
 Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo queda un problema referente a casos de programación real y es el hecho de que el numero 1000 es un numero puesto por nosotros; para esto podemos acceder al tamaño del arreglo de manera dinámica por medio de la propiedad _length_ la cual posee cada arreglo `nombreDelArreglo.length`, quedando así:
@@ -49,6 +51,8 @@ Aquí tenemos mil lineas de código con un valor diferente cada una, sin embargo
     for (int n = 0; n < values.length; n++){
         valores[n]= random(0,10);
     }
+
+### Ejemplo
 
 * [Ejemplo - Arreglos 01](https://www.openprocessing.org/sketch/655072)
 * [Ejemplo - Arreglos 02](https://www.openprocessing.org/sketch/655079)
