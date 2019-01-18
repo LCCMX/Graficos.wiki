@@ -5,7 +5,6 @@ Es una funcion dentro de processing, se encarga de generar números aleatorios c
     int r = int(random(0,9));
     //resultado
     r = 2
-    r = 8
 
 Este tipo de funciones de aleatoriedad las llamamos _pseudo-random_, es una función matemática que simula lo aleatorio.
 
