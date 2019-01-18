@@ -25,6 +25,4 @@ Por este:
 * [Ejemplo - Modulo 01](https://www.openprocessing.org/sketch/655272)
 * [Ejemplo - Modulo 02](https://www.openprocessing.org/sketch/655274)
 * [Ejemplo - Modulo 03](https://www.openprocessing.org/sketch/655286)
-* [Ejemplo - Probabilidad 00](https://www.openprocessing.org/sketch/655290)
-* [Ejemplo - Random 00](https://www.openprocessing.org/sketch/655292)
 
