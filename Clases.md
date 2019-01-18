@@ -66,6 +66,8 @@ Estas son las funciones que vimos anteriormente, es donde se ejecutan instruccio
 ### Nota
 La clase existe en su propio bloque de código y se puede poner en cualquier parte del programa. Las variables establecidas dentro de la clase, solo son utilizadas por ella misma. Es decir se comportan como variables locales de la clase.
 
+### Ejemplo
+
 [Ejemplo - Clases 00](https://github.com/LCCMX/Graficos/blob/master/Processing/B%C3%A1sicos/clases/clases00/clases00.pde)
 
 ## Creando objetos (Clases 01)
@@ -95,6 +97,8 @@ En caso de que tu función/método utilice argumentos, solo tienes que especific
 
       clase.metodo(variables(int,float,string,char,boolean),variables(int,float,string,char,boolean));`
 
+### Ejemplo
+
 [Ejemplo - Clases 01](https://www.openprocessing.org/sketch/655036)
 
 ## Argumentos del constructor
@@ -121,5 +125,7 @@ Entonces cuando declaramos al objeto al inicio de `setup()`:
 ### Processing tabs.
  
 Processing te da la posibilidad de estructurar tu código de forma mas ordenada con las pestañas/tabs, ahí puedes especificar tu clase sin tener que dejarlo en la misma pestaña. Solo tienes que ir aun lado del nombre de tu archivo y dar click en el triangulo blanco. Te aparecerá una ventanilla donde puedes crear tu pestaña.
+
+### Ejemplo
 
 [Ejemplo - Clases 02](https://www.openprocessing.org/sketch/655040)
